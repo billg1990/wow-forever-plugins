@@ -1,0 +1,5 @@
+## Interface: 16001
+## Title: ItemLevelTooltip
+## Notes: Shows the item level on gear tooltips.
+
+Core.lua

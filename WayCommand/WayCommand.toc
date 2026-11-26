@@ -1,3 +1,5 @@
-## Interface: 120005
+## Interface: 16001
 ## Title: WayCommand
+## Notes: /way x y puts a map pin at those coordinates, no TomTom needed.
+
 core.lua
