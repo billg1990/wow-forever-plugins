@@ -169,6 +169,7 @@ end
 
 local function ApplyFishingSettings()
    SetTempCVar("SoftTargetInteract", "3") -- lets the Interact key reach the bobber
+   SetTempCVar("SoftTargetInteractRange", "30") -- a long cast lands farther away than the usual reach
    SetTempCVar("Sound_EnableSFX", "1")
    SetTempCVar("Sound_SFXVolume", tostring(db.sound))
 end
