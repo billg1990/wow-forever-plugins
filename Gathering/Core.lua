@@ -243,9 +243,27 @@ local function ListCategories()
       names[#names + 1] = Highlight(CategoryLabel(category))
    end
    Print("you can look for: " .. table.concat(names, ", ") .. ".")
-   print("  /gt mining  - list the ores, and how many spots each has in this zone")
-   print("  /gt mining silver  - show the silver spots on this zone's map")
-   print("  /gt clear  - remove the spots")
+   if shown then
+      print("  Showing now: " .. KindLabel(shown.kind) .. " in " .. MapName(shown.mapID) .. ".")
+   end
+   print("  Type /gt mining to list the ores in this zone, or /gt help for all commands.")
+end
+
+local function HelpLine(command, text)
+   print("  |cffffd100" .. command .. "|r  " .. text)
+end
+
+local function ShowHelp()
+   Print("shows on the world map where an ore or herb can spawn in the zone you're in, so you can"
+      .. " plan a route. One kind at a time; the spots go away when you leave the zone.")
+   HelpLine("/gt", "list what you can look for")
+   HelpLine("/gt mining", "list the ores in this zone, with how many spots each has (or /gt herbs)")
+   HelpLine("/gt mining silver", "show the silver spots on this zone's map (or just /gt silver)")
+   HelpLine("/gt herbs peacebloom", "the same for herbs")
+   HelpLine("/gt clear", "remove the spots")
+   HelpLine("/gt help", "show this help")
+   print("  Names work in English or your game's language, and the start of a name is enough (/gt thor)."
+      .. " /gathering works the same as /gt.")
    if shown then
       print("  Showing now: " .. KindLabel(shown.kind) .. " in " .. MapName(shown.mapID) .. ".")
    end
@@ -310,8 +328,12 @@ end
 
 local function OnCommand(msg)
    local text = Normalize(msg or "")
-   if text == "" or text == "help" then
+   if text == "" then
       ListCategories()
+      return
+   end
+   if text == "help" then
+      ShowHelp()
       return
    end
    if text == "clear" then

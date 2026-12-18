@@ -116,12 +116,35 @@ end
 hooksecurefunc(ChatFrameUtil, "InsertLink", OnLinkInserted)
 hooksecurefunc(ChatFrameUtil, "OpenChat", OnLinkInserted)
 
+local function StateText()
+   return IsEnabled() and "|cff00ff00on|r" or "|cffff0000off|r"
+end
+
+local function HelpLine(command, text)
+   print("  |cffffd100" .. command .. "|r  " .. text)
+end
+
+local function ShowHelp()
+   print("|cff33ff99EnglishLinks|r: shift-clicking an item or quest into chat inserts its English name,"
+      .. " whatever language your game is in. Now " .. StateText() .. ".")
+   HelpLine("Shift+click", "insert the English name")
+   HelpLine("Shift+Alt+click", "insert the name in your own language")
+   HelpLine("/englinks", "turn on or off")
+   HelpLine("/englinks help", "show this help")
+   if ns.isEnglishClient then
+      print("  Your client is already English, so links are unchanged.")
+   end
+end
+
 SLASH_ENGLISHLINKS1 = "/englinks"
-SlashCmdList["ENGLISHLINKS"] = function()
+SlashCmdList["ENGLISHLINKS"] = function(msg)
+   if (msg or ""):match("%S") then
+      ShowHelp()
+      return
+   end
    EnglishLinksDB = EnglishLinksDB or {}
    EnglishLinksDB.disabled = IsEnabled()
-   local state = IsEnabled() and "|cff00ff00on|r" or "|cffff0000off|r"
-   print("|cff33ff99EnglishLinks|r: " .. state)
+   print("|cff33ff99EnglishLinks|r: " .. StateText() .. ". Type /englinks help for how to use it.")
    if ns.isEnglishClient then
       print("|cff33ff99EnglishLinks|r: your client is already English, so links are unchanged.")
    end
