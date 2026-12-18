@@ -7,11 +7,12 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 | **WayCommand** | `/way 45.2 67.8` puts a map pin at those coordinates on your current map. No TomTom needed. |
 | **EnglishLinks** | Shift-clicking an item or quest into chat inserts its **English** name, even if your game is in another language. Hold **Alt** as well (Shift+Alt+click) to keep your own language. `/englinks` turns it on/off. |
 | **ItemLevelTooltip** | Adds an "Item Level N" line to the tooltip of gear, so you see the item level and not just the required level. |
+| **Gathering** | `/gt mining silver` shows on the world map every spot where silver can spawn in the zone you're in, so you can plan a route. `/gt` lists what you can look for, `/gt mining` lists the ores here, `/gt clear` removes the spots. |
 | **EasyFishing** | One key to fish. `/ef` (or `/easyfishing`) turns it on: press **F** to cast, press it again to reel in. Turn it off and F goes back to your normal spell. |
 
 ## Install
 
-Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip` and `EasyFishing` folders into:
+Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing` and `Gathering` folders into:
 
 ```
 World of Warcraft\_forever_\Interface\AddOns\
@@ -21,6 +22,11 @@ Then restart the game (or `/reload`) and make sure they're enabled in the AddOns
 
 ## Notes
 
+- **Gathering**
+  - Works for Mining and Herbalism. `/gathering` is the same as `/gt`. You can leave out the category (`/gt silver`), type just the start of a name (`/gt thor`), and use English names or your game's language.
+  - Only one thing is shown at a time: a new command replaces the last one. The spots are for the zone you're in, and go away when you leave it.
+  - The spots are every place a node *can* spawn (from [QuestieDB](https://github.com/Questie/QuestieDB)'s Forever data), not where one is right now. The game spreads a few nodes over many spots, and rare ores like silver and gold share their spots with other ores, so most spots are empty or hold something else at any moment. Use them to see the pattern and plan a route.
+  - To refresh the data: `python3 tools/generate_gathering_data.py`
 - **EasyFishing**
   - `/ef` turns it on or off. `/ef key G` changes the key (default F). `/ef sound 80` sets how loud sound effects get while fishing (default 100%, the game's maximum). `/ef help` lists the commands.
   - While it's on, the key is taken over on top of your normal binding; your saved key bindings aren't changed. Turning it off, `/reload`ing or logging out gives the key back.

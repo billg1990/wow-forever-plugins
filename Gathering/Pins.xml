@@ -1,0 +1,8 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+   <!-- One spot on the world map. GatheringMapPinMixin is in Core.lua. -->
+   <Frame name="GatheringMapPinTemplate" mixin="GatheringMapPinMixin" virtual="true">
+      <Scripts>
+         <OnLoad method="OnLoad"/>
+      </Scripts>
+   </Frame>
+</Ui>
