@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Easy Fishing
+## Notes: One key to fish: press it to cast, press it again to reel in. /ef to turn on or off.
+## SavedVariables: EasyFishingDB
+## SavedVariablesPerCharacter: EasyFishingCharDB
+
+Core.lua
