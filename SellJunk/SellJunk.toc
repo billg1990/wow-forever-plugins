@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: SellJunk
+## Notes: Sells your grey (junk) items when you talk to a merchant. /selljunk turns it on or off.
+## SavedVariables: SellJunkDB
+
+Core.lua
