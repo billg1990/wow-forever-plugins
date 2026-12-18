@@ -11,6 +11,9 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 | **Gathering** | `/gt mining silver` shows on the world map every spot where silver can spawn in the zone you're in, so you can plan a route. `/gt` lists what you can look for, `/gt mining` lists the ores here, `/gt clear` removes the spots. |
 | **EasyFishing** | One key to fish. `/ef` (or `/easyfishing`) turns it on: press **F** to cast, press it again to reel in. Turn it off and F goes back to your normal spell. |
 
+Forgot how one works? Every addon has a help command that says what it does and lists its commands:
+`/way help`, `/englinks help`, `/ilvl help`, `/ef help`, `/gt help`, `/selljunk help`.
+
 ## Install
 
 Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering` and `SellJunk` folders into:

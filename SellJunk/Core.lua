@@ -73,9 +73,28 @@ end)
 frame:RegisterEvent("MERCHANT_SHOW")
 frame:RegisterEvent("MERCHANT_CLOSED")
 
+local function StateText()
+   return IsEnabled() and "|cff00ff00on|r" or "|cffff0000off|r"
+end
+
+local function HelpLine(command, text)
+   print("  |cffffd100" .. command .. "|r  " .. text)
+end
+
+local function ShowHelp()
+   Print("when you talk to a merchant, sells all your grey (junk) items and tells you how much you got."
+      .. " Sold something by mistake? Buy it back on the merchant's Buyback tab. Now " .. StateText() .. ".")
+   HelpLine("/selljunk", "turn on or off")
+   HelpLine("/selljunk help", "show this help")
+end
+
 SLASH_SELLJUNK1 = "/selljunk"
-SlashCmdList["SELLJUNK"] = function()
+SlashCmdList["SELLJUNK"] = function(msg)
+   if (msg or ""):match("%S") then
+      ShowHelp()
+      return
+   end
    SellJunkDB = SellJunkDB or {}
    SellJunkDB.disabled = IsEnabled()
-   Print(IsEnabled() and "|cff00ff00on|r" or "|cffff0000off|r")
+   Print(StateText() .. ". Type /selljunk help for how to use it.")
 end

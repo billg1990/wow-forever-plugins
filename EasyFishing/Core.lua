@@ -289,11 +289,18 @@ frame:RegisterUnitEvent("UNIT_SPELLCAST_CHANNEL_STOP", "player")
 -- Commands
 ------------------------------------------------------------------------------------------
 
+local function HelpLine(command, text)
+   print("  |cffffd100" .. command .. "|r  " .. text)
+end
+
 local function ShowHelp()
-   Print("commands (/easyfishing or /ef):")
-   print("  /ef  - turn on or off")
-   print("  /ef key F  - choose the fishing key (now " .. KeyName() .. ")")
-   print("  /ef sound 80  - sound effects volume while fishing, 0 to 100% (now " .. Percent(db.sound) .. ")")
+   Print("one key to fish: press it to cast, press it again to reel in. Your key goes back to normal"
+      .. " when you turn it off or combat starts. Now " .. (charDB.on and "|cff00ff00on|r" or "|cffff0000off|r") .. ".")
+   HelpLine("/ef", "turn Easy Fishing on or off (or /ef on, /ef off)")
+   HelpLine("/ef key F", "choose the fishing key (now " .. KeyName() .. ")")
+   HelpLine("/ef sound 80", "sound effects volume while fishing, 0 to 100% (now " .. Percent(db.sound) .. ")")
+   HelpLine("/ef help", "show this help")
+   print("  /easyfishing works the same as /ef.")
 end
 
 local function SetKeyCommand(arg)

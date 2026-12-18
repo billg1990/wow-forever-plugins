@@ -61,3 +61,12 @@ local function AddItemLevel(tooltip, data)
 end
 
 TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, AddItemLevel)
+
+-- It has no settings; the command is only there to remind you what it does.
+SLASH_ITEMLEVELTOOLTIP1 = "/ilvl"
+SLASH_ITEMLEVELTOOLTIP2 = "/itemleveltooltip"
+SlashCmdList["ITEMLEVELTOOLTIP"] = function()
+   print("|cff33ff99ItemLevelTooltip|r: adds an \"Item Level N\" line to the tooltip of gear, so you see"
+      .. " the item level and not just the required level. It's always on; there's nothing to set up.")
+   print("  |cffffd100/ilvl help|r  show this help")
+end
