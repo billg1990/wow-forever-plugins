@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: SquareMap
+## Notes: Makes the minimap square with a thin dark border, so you see more of the map. /squaremap turns it on or off.
+## X-Command: /squaremap
+## SavedVariables: SquareMapDB
+
+Core.lua

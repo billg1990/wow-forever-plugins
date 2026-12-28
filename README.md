@@ -7,6 +7,7 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 | **WayCommand** | `/way 45.2 67.8` puts a map pin at those coordinates on your current map. No TomTom needed. |
 | **EnglishLinks** | Shift-clicking an item or quest into chat inserts its **English** name, even if your game is in another language. Hold **Alt** as well (Shift+Alt+click) to keep your own language. `/englinks` turns it on/off. |
 | **ItemLevelTooltip** | Adds an "Item Level N" line to the tooltip of gear, so you see the item level and not just the required level. |
+| **SquareMap** | Makes the minimap square with a thin dark border, so you see the corners the round one cuts off. `/squaremap` switches between square and round. |
 | **MyAddons** | `/myaddons` lists your addons, one per line, with their main command. |
 | **Rares** | Silver stars on zone maps wherever a rare can spawn (hover one for its name and level), and an alert with a sound when a rare is actually near you. `/rares` lists the rares in your zone. |
 | **SellJunk** | Sells all your grey (junk) items when you talk to a merchant, and tells you how much you got. `/selljunk` turns it on/off. |
@@ -16,11 +17,11 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 Forgot a command? `/myaddons` (the **MyAddons** addon) lists all your addons with their main command.
 
 Forgot how one works? Every addon has a help command that says what it does and lists its commands:
-`/way help`, `/englinks help`, `/ilvl help`, `/ef help`, `/gt help`, `/selljunk help`, `/rares help`.
+`/way help`, `/englinks help`, `/ilvl help`, `/ef help`, `/gt help`, `/selljunk help`, `/rares help`, `/squaremap help`.
 
 ## Install
 
-Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk`, `Rares` and `MyAddons` folders into:
+Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk`, `Rares`, `MyAddons` and `SquareMap` folders into:
 
 ```
 World of Warcraft\_forever_\Interface\AddOns\
@@ -30,6 +31,10 @@ Then restart the game (or `/reload`) and make sure they're enabled in the AddOns
 
 ## Notes
 
+- **SquareMap**
+  - The game's header bar (tracking button, zone name, clock, calendar) stays and sits just above the square; the mail icon shows in the map's top-left corner. The zoom buttons are hidden: zoom with the mouse wheel over the map.
+  - It works with the game's Edit Mode settings for the minimap (size, header underneath, rotate, coordinates). With "rotate minimap" on there is no north arrow, because that's part of the round frame.
+  - Addons that put buttons around the minimap are told it's square, so they follow its edge.
 - **Rares**
   - Stars only appear on zone maps (like Elwynn Forest), never on continent or world maps. They show where a rare *can* spawn, from [QuestieDB](https://github.com/Questie/QuestieDB)'s Forever data, not whether it's up right now.
   - Alerts come from the game itself, so there are no false alarms, but the game only shows a rare when its nameplate appears or you target or mouse over it. Turn on enemy nameplates (V) for the best range; Rares raises the nameplate range while alerts are on and puts it back when you turn them off. Each rare alerts once.
