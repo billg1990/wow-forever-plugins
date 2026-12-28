@@ -7,6 +7,7 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 | **WayCommand** | `/way 45.2 67.8` puts a map pin at those coordinates on your current map. No TomTom needed. |
 | **EnglishLinks** | Shift-clicking an item or quest into chat inserts its **English** name, even if your game is in another language. Hold **Alt** as well (Shift+Alt+click) to keep your own language. `/englinks` turns it on/off. |
 | **ItemLevelTooltip** | Adds an "Item Level N" line to the tooltip of gear, so you see the item level and not just the required level. |
+| **Dungeon Maps** *(by KullThran, not ours)* | Dungeon and raid floor plans on the world map (M) and minimap, with your position and the bosses. `/dmaps` opens its atlas. |
 | **SquareMap** | Makes the minimap square with a thin dark border, so you see the corners the round one cuts off. `/squaremap` switches between square and round. |
 | **MyAddons** | `/myaddons` lists your addons, one per line, with their main command. |
 | **Rares** | Silver stars on zone maps wherever a rare can spawn (hover one for its name and level), and an alert with a sound when a rare is actually near you. `/rares` lists the rares in your zone. |
@@ -21,7 +22,7 @@ Forgot how one works? Every addon has a help command that says what it does and 
 
 ## Install
 
-Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk`, `Rares`, `MyAddons` and `SquareMap` folders into:
+Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk`, `Rares`, `MyAddons`, `SquareMap` and `DungeonMaps` folders into:
 
 ```
 World of Warcraft\_forever_\Interface\AddOns\
@@ -31,6 +32,9 @@ Then restart the game (or `/reload`) and make sure they're enabled in the AddOns
 
 ## Notes
 
+- **Dungeon Maps** is a third-party addon by KullThran ([GitHub](https://github.com/KullThran/DungeonMaps), [CurseForge](https://www.curseforge.com/wow/addons/dungeon-maps)), included here as an unmodified copy of version 1.8.2 so everything installs from one place. Its own license is in `DungeonMaps/LICENSE` and allows unmodified copies with the license and folder structure kept, so **don't edit anything in that folder**.
+  - To update it to a newer release: `tools/update_dungeon_maps.sh v1.8.3` (use the new version's tag).
+  - By default it shares the boss positions it learns in Forever's own dungeons with other players of the addon; a checkbox on its welcome screen turns that off. Party members who also have it see each other on the map.
 - **SquareMap**
   - The game's header bar (tracking button, zone name, clock, calendar) stays and sits just above the square; the mail icon shows in the map's top-left corner. The zoom buttons are hidden: zoom with the mouse wheel over the map.
   - It works with the game's Edit Mode settings for the minimap (size, header underneath, rotate, coordinates). With "rotate minimap" on there is no north arrow, because that's part of the round frame.

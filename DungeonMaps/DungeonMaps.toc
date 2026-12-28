@@ -1,0 +1,78 @@
+## Interface: 16001
+## Title: Dungeon Maps
+## Notes: Shows your position on the minimap and on maps of dungeons and raids.
+## Notes-esES: Muestra tu posición en el minimapa y en los mapas de mazmorras y bandas.
+## Notes-esMX: Muestra tu posición en el minimapa y en los mapas de calabozos y bandas.
+## Notes-deDE: Zeigt deine Position auf der Minikarte und auf Karten von Dungeons und Schlachtzügen.
+## Notes-frFR: Affiche votre position sur la minicarte et sur les cartes des donjons et des raids.
+## Notes-itIT: Mostra la tua posizione sulla minimappa e sulle mappe di spedizioni e incursioni.
+## Notes-ptBR: Mostra sua posição no minimapa e nos mapas de masmorras e raides.
+## Notes-ruRU: Показывает ваше местоположение на миникарте и на картах подземелий и рейдов.
+## Notes-koKR: 미니맵과 던전, 공격대 지도에 내 위치를 표시합니다.
+## Notes-zhCN: 在小地图以及地下城和团队副本地图上显示你的位置。
+## Notes-zhTW: 在小地圖以及地城和團隊副本地圖上顯示你的位置。
+## Author: KullThran
+## Version: 1.8.2
+## SavedVariables: DungeonMapsDB
+## AddonCompartmentFunc: DungeonMaps_OnAddonCompartmentClick
+## Category: Map & Minimap
+## IconTexture: Interface\AddOns\DungeonMaps\Media\MinimapIcon
+## X-Curse-Project-ID: 1834246
+## X-Wago-ID: rNkgaONa
+
+Data\Maps.lua
+Data\Zones.lua
+Data\Motor.lua
+Data\Previews.lua
+Data\LoadScreens.lua
+Data\Anchors.lua
+Data\Bosses.lua
+Data\Routes.lua
+Data\BossTips.lua
+Data\Dungeons.lua
+Data\Levels.lua
+Data\NpcNames.lua
+Data\QuestTips.lua
+Data\Holidays.lua
+Data\Phases.lua
+Data\Entrances.lua
+Data\WorldBounds.lua
+Data\TierSets.lua
+Data\ForeverArt.lua
+Locales.lua
+Util.lua
+Motor.lua
+Odometro.lua
+Ajuste.lua
+Brujula.lua
+Sonda.lua
+Locator.lua
+Allies.lua
+BossModel.lua
+EditorRuta.lua
+Camino.lua
+Bosses.lua
+Contribute.lua
+BossList.lua
+QuestLearn.lua
+Seasons.lua
+Darkmoon.lua
+QuestLoot.lua
+QuestMarkers.lua
+Route.lua
+RouteMap.lua
+QuestFloat.lua
+QuestTracker.lua
+DungeonTracker.lua
+Version.lua
+Canvas.lua
+Maqueta.lua
+Zones.lua
+MinimapLayer.lua
+WorldMapLayer.lua
+Atlas.lua
+Tiers.lua
+Options.lua
+Welcome.lua
+MinimapButton.lua
+Core.lua

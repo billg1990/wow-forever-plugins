@@ -1,0 +1,7 @@
+<!-- Dungeon Maps: atajos de teclado (menú Teclado del juego → AddOns, o pestaña General del addon).
+     Por defecto Mayús+J (también lo pone Options.lua la primera vez, si no tienes tecla para él). -->
+<Bindings>
+  <Binding name="DUNGEONMAPS_OPTIONS" header="DUNGEONMAPS" category="ADDONS" default="SHIFT-J">
+    DungeonMaps_ToggleOptions()
+  </Binding>
+</Bindings>
