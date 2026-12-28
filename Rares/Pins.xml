@@ -1,0 +1,10 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+   <!-- One rare's spawn spot on the world map. RaresMapPinMixin is in Core.lua. -->
+   <Frame name="RaresMapPinTemplate" mixin="RaresMapPinMixin" enableMouse="true" virtual="true">
+      <Scripts>
+         <OnLoad method="OnLoad"/>
+         <OnEnter method="OnMouseEnter"/>
+         <OnLeave method="OnMouseLeave"/>
+      </Scripts>
+   </Frame>
+</Ui>
