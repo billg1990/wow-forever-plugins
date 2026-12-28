@@ -1,6 +1,7 @@
 ## Interface: 16001
 ## Title: Gathering
 ## Notes: /gt mining silver shows where silver can spawn on your current zone's map.
+## X-Command: /gt
 
 Data\Nodes.lua
 Core.lua

@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: MyAddons
+## Notes: /myaddons lists your addons and their main command.
+## X-Command: /myaddons
+
+Core.lua
