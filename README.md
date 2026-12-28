@@ -7,17 +7,20 @@ Small addons for **World of Warcraft: Forever** (interface `16001`).
 | **WayCommand** | `/way 45.2 67.8` puts a map pin at those coordinates on your current map. No TomTom needed. |
 | **EnglishLinks** | Shift-clicking an item or quest into chat inserts its **English** name, even if your game is in another language. Hold **Alt** as well (Shift+Alt+click) to keep your own language. `/englinks` turns it on/off. |
 | **ItemLevelTooltip** | Adds an "Item Level N" line to the tooltip of gear, so you see the item level and not just the required level. |
+| **MyAddons** | `/myaddons` lists your addons, one per line, with their main command. |
 | **Rares** | Silver stars on zone maps wherever a rare can spawn (hover one for its name and level), and an alert with a sound when a rare is actually near you. `/rares` lists the rares in your zone. |
 | **SellJunk** | Sells all your grey (junk) items when you talk to a merchant, and tells you how much you got. `/selljunk` turns it on/off. |
 | **Gathering** | `/gt mining silver` shows on the world map every spot where silver can spawn in the zone you're in, so you can plan a route. `/gt` lists what you can look for, `/gt mining` lists the ores here, `/gt clear` removes the spots. |
 | **EasyFishing** | One key to fish. `/ef` (or `/easyfishing`) turns it on: press **F** to cast, press it again to reel in. Turn it off and F goes back to your normal spell. |
+
+Forgot a command? `/myaddons` (the **MyAddons** addon) lists all your addons with their main command.
 
 Forgot how one works? Every addon has a help command that says what it does and lists its commands:
 `/way help`, `/englinks help`, `/ilvl help`, `/ef help`, `/gt help`, `/selljunk help`, `/rares help`.
 
 ## Install
 
-Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk` and `Rares` folders into:
+Copy the `WayCommand`, `EnglishLinks`, `ItemLevelTooltip`, `EasyFishing`, `Gathering`, `SellJunk`, `Rares` and `MyAddons` folders into:
 
 ```
 World of Warcraft\_forever_\Interface\AddOns\

@@ -1,6 +1,7 @@
 ## Interface: 16001
 ## Title: Rares
 ## Notes: Silver stars on zone maps where rares can spawn, and an alert when a rare is near you. /rares help
+## X-Command: /rares
 ## SavedVariables: RaresDB
 
 Data\Rares.lua

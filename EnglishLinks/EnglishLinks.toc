@@ -1,6 +1,7 @@
 ## Interface: 16001
 ## Title: EnglishLinks
 ## Notes: Shift-clicked item and quest links go into chat with their English names.
+## X-Command: /englinks
 ## SavedVariables: EnglishLinksDB
 
 Core.lua
